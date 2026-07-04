@@ -321,8 +321,8 @@ h3 {
 }
 
 .hobbies-grid article {
-  min-height: 160px;
-  padding: 20px;
+  min-height: 118px;
+  padding: 18px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background:
@@ -331,7 +331,7 @@ h3 {
 
 .hobbies-grid span {
   display: block;
-  margin-bottom: 16px;
+  margin-bottom: 10px;
   color: var(--signal);
   font-weight: 800;
 }
@@ -339,7 +339,7 @@ h3 {
 .hobbies-grid p {
   margin-bottom: 0;
   color: var(--muted);
-  font-size: 0.94rem;
+  font-size: 0.9rem;
 }
 
 .overview-section {
